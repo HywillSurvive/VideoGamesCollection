@@ -14,6 +14,15 @@ class Program
 {
     static void Main(string[] args)
     {
-        
+        Game();
+    }
+    static void Game()
+    {
+        string[] gameTitles = { "Poot", "Pootis", "PootisBird", "PootScout", "HeavyMama" };
+        int[] minutesPlayed = { 10, 27, 5, 200, 66 };
+        for (int i = 0; i < gameTitles.Length; i++ )
+        {
+            Console.WriteLine($"{gameTitles[i]} = {minutesPlayed[i]} ");
+        }
     }
 }
